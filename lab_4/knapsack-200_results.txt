@@ -1,0 +1,99 @@
+Instance: knapsack-200.txt  (200 items)
+Cooling function: g
+SA with k=10
+max_iter=   10 | best=130836  avg=52031.2  worst=0
+  Run 1: 0
+  Run 2: 129320
+  Run 3: 130836
+  Run 4: 0
+  Run 5: 0
+
+SA with k=100
+max_iter=  100 | best=131538  avg=131009.2  worst=130637
+  Run 1: 130637
+  Run 2: 131156
+  Run 3: 130767
+  Run 4: 130948
+  Run 5: 131538
+
+SA with k=1000
+max_iter= 1000 | best=132883  avg=132369.6  worst=131863
+  Run 1: 132505
+  Run 2: 131863
+  Run 3: 132883
+  Run 4: 132207
+  Run 5: 132390
+
+SA with k=10000
+max_iter=10000 | best=132714  avg=132295.2  worst=131648
+  Run 1: 132661
+  Run 2: 132685
+  Run 3: 131768
+  Run 4: 132714
+  Run 5: 131648
+Instance: knapsack-200.txt  (200 items)
+Cooling function: g1
+SA with k=10
+max_iter=   10 | best=131787  avg=77989.2  worst=0
+  Run 1: 0
+  Run 2: 131787
+  Run 3: 130721
+  Run 4: 0
+  Run 5: 127438
+
+SA with k=100
+max_iter=  100 | best=132786  avg=105685.4  worst=0
+  Run 1: 132349
+  Run 2: 132786
+  Run 3: 0
+  Run 4: 132498
+  Run 5: 130794
+
+SA with k=1000
+max_iter= 1000 | best=132173  avg=131299.0  worst=130305
+  Run 1: 130573
+  Run 2: 131421
+  Run 3: 132023
+  Run 4: 132173
+  Run 5: 130305
+
+SA with k=10000
+max_iter=10000 | best=132713  avg=132130.8  worst=131674
+  Run 1: 131924
+  Run 2: 131674
+  Run 3: 132117
+  Run 4: 132226
+  Run 5: 132713
+Instance: knapsack-200.txt  (200 items)
+Cooling function: g2
+SA with k=10
+max_iter=   10 | best=121763  avg=47961.8  worst=0
+  Run 1: 118046
+  Run 2: 121763
+  Run 3: 0
+  Run 4: 0
+  Run 5: 0
+
+SA with k=100
+max_iter=  100 | best=131621  avg=78071.2  worst=0
+  Run 1: 131621
+  Run 2: 128417
+  Run 3: 0
+  Run 4: 0
+  Run 5: 130318
+
+SA with k=1000
+max_iter= 1000 | best=132194  avg=131992.0  worst=131483
+  Run 1: 131483
+  Run 2: 132178
+  Run 3: 132025
+  Run 4: 132080
+  Run 5: 132194
+
+SA with k=10000
+max_iter=10000 | best=133206  avg=132868.2  worst=132625
+  Run 1: 132625
+  Run 2: 132766
+  Run 3: 132707
+  Run 4: 133037
+  Run 5: 133206

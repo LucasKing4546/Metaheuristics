@@ -1,0 +1,84 @@
+
+Running SAHC with k=10
+  Run 1: Fitness = 131932
+  Run 2: Fitness = 0
+  Run 3: Fitness = 0
+  Run 4: Fitness = 131944
+  Run 5: Fitness = 130392
+
+Running SAHC with k=100
+  Run 1: Fitness = 132242
+  Run 2: Fitness = 130997
+  Run 3: Fitness = 131560
+  Run 4: Fitness = 132014
+  Run 5: Fitness = 131440
+
+Running SAHC with k=1000
+  Run 1: Fitness = 0
+  Run 2: Fitness = 130136
+  Run 3: Fitness = 0
+  Run 4: Fitness = 131778
+  Run 5: Fitness = 131036
+
+Running SAHC with k=10000
+  Run 1: Fitness = 0
+  Run 2: Fitness = 133041
+  Run 3: Fitness = 0
+  Run 4: Fitness = 131441
+  Run 5: Fitness = 131527
+
+Running SAHC with k=10
+  Run 1: Fitness = 0
+  Run 2: Fitness = 661
+  Run 3: Fitness = 0
+  Run 4: Fitness = 506
+  Run 5: Fitness = 522
+
+Running SAHC with k=100
+  Run 1: Fitness = 525
+  Run 2: Fitness = 0
+  Run 3: Fitness = 477
+  Run 4: Fitness = 0
+  Run 5: Fitness = 0
+
+Running SAHC with k=1000
+  Run 1: Fitness = 0
+  Run 2: Fitness = 455
+  Run 3: Fitness = 416
+  Run 4: Fitness = 564
+  Run 5: Fitness = 640
+
+Running SAHC with k=10000
+  Run 1: Fitness = 600
+  Run 2: Fitness = 0
+  Run 3: Fitness = 0
+  Run 4: Fitness = 576
+  Run 5: Fitness = 545
+
+Running SAHC with k=10
+  Run 1: Fitness = 131138
+  Run 2: Fitness = 131836
+  Run 3: Fitness = 130245
+  Run 4: Fitness = 0
+  Run 5: Fitness = 132723
+
+Running SAHC with k=100
+  Run 1: Fitness = 131703
+  Run 2: Fitness = 132018
+  Run 3: Fitness = 131839
+  Run 4: Fitness = 132844
+  Run 5: Fitness = 0
+
+Running SAHC with k=1000
+  Run 1: Fitness = 131105
+  Run 2: Fitness = 132608
+  Run 3: Fitness = 131639
+  Run 4: Fitness = 131845
+  Run 5: Fitness = 0
+
+Running SAHC with k=10000
+  Run 1: Fitness = 0
+  Run 2: Fitness = 131740
+  Run 3: Fitness = 131635
+  Run 4: Fitness = 0
+  Run 5: Fitness = 132135
